@@ -26,7 +26,7 @@ const akash = {
   job: "Freelance designer and front-end developer",
   from: "India",
   makingWebsitesSince: 2020,
-  currentlyBuilding: "Free resume and biodata tools (no login, no payment)",
+  currentlyBuilding: "Free resume tools (no login, no payment)",
   currentlyLearning: "React ⚛️",
   sideQuest: "Turning CSS tricks into Instagram reels 🎬",
   favouriteProperty: "display: flex; // when it behaves",
