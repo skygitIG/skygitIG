@@ -30,7 +30,7 @@ const akash = {
   job: "Freelance designer and front-end developer",
   from: "India 🇮🇳",
   makingWebsitesSince: 2020,
-  currentlyBuilding: "Free resume and biodata tools (no login, no payment)",
+  currentlyBuilding: "Copy-paste CSS components for everyone",
   currentlyLearning: "React ⚛️",
   sideQuest: "Turning CSS tricks into Instagram reels 🎬",
   favouriteProperty: "display: flex; // when it behaves",
@@ -42,7 +42,9 @@ const akash = {
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,astro,tailwind,bootstrap&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Astro, Tailwind CSS, Bootstrap" />
   <br />
-  <img src="https://skillicons.dev/icons?i=php,laravel,figma,vscode,git,github,vercel,netlify&theme=dark" alt="PHP, Laravel, Figma, VS Code, Git, GitHub, Vercel, Netlify" />
+  <img src="https://skillicons.dev/icons?i=nextjs,nodejs,vite,sass,php,laravel,mysql,supabase&theme=dark" alt="Next.js, Node.js, Vite, Sass, PHP, Laravel, MySQL, Supabase" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=figma,vscode,git,github,npm,vercel,netlify,cloudflare&theme=dark" alt="Figma, VS Code, Git, GitHub, npm, Vercel, Netlify, Cloudflare" />
 </p>
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" alt="" width="30" height="30" align="top" /> Stuff I've shipped
@@ -50,17 +52,16 @@ const akash = {
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>📄 <a href="https://github.com/skygitIG/resume-biodata-builder">Resume &amp; Biodata Builder</a></h3>
-      <p>Make a resume or marriage biodata and download the PDF. No login, no payment, no drama.</p>
-      <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white" alt="Astro" />
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-      <img src="https://img.shields.io/badge/Tailwind-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
+      <h3>🔘 <a href="https://github.com/skygitIG/css-buttons-collection">CSS Buttons Collection</a></h3>
+      <p>Free copy-paste button designs with live previews. Pure HTML + CSS, no libraries.</p>
+      <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
+      <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
     </td>
     <td width="50%" valign="top">
-      <h3>💍 <a href="https://github.com/skygitIG/vivah-biodata">Vivah Biodata</a></h3>
-      <p>Because your biodata deserves better than a Word file. Ready-made templates and a free PDF maker.</p>
-      <img src="https://img.shields.io/badge/Tailwind-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
-      <img src="https://img.shields.io/badge/GSAP-0AE448?style=flat-square&logo=greensock&logoColor=black" alt="GSAP" />
+      <h3>📼 <a href="https://github.com/skygitIG/Reels-since-july-2023">Reels Since July 2023</a></h3>
+      <p>The full archive of reel effects from July 2023 onwards. Pick one, tweak it, ship it.</p>
+      <img src="https://img.shields.io/github/stars/skygitIG/Reels-since-july-2023?style=flat-square&label=Stars&color=06B6D4" alt="Stars" />
+      <img src="https://img.shields.io/github/forks/skygitIG/Reels-since-july-2023?style=flat-square&label=Forks&color=7C3AED" alt="Forks" />
     </td>
   </tr>
   <tr>
@@ -88,7 +89,7 @@ const akash = {
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=skygitIG&hide_border=true&background=00000000&ring=EC4899&fire=EC4899&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=EC4899&sideLabels=A78BFA&dates=9CA3AF&stroke=374151" />
-    <img src="https://streak-stats.demolab.com/?user=skygitIG&hide_border=true&background=00000000&ring=EC4899&fire=EC4899&currStreakNum=111827&sideNums=111827&currStreakLabel=DB2777&sideLabels=7C3AED&dates=6B7280&stroke=D1D5DB" alt="GitHub streak stats" width="100%" />
+    <img src="https://streak-stats.demolab.com/?user=skygitIG&hide_border=true&background=00000000&ring=EC4899&fire=EC4899&currStreakNum=111827&sideNums=111827&currStreakLabel=DB2777&sideLabels=7C3AED&dates=6B7280&stroke=D1D5DB" alt="GitHub streak stats" width="480" />
   </picture>
 </p>
 
