@@ -84,15 +84,6 @@ const akash = {
   <a href="https://github.com/skygitIG?tab=repositories"><img src="https://img.shields.io/badge/Peek%20at%20everything%20else-%E2%86%92-EC4899?style=for-the-badge&labelColor=1F2937" alt="Peek at everything else" /></a>
 </p>
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Chart%20Increasing.png" alt="" width="30" height="30" align="top" /> Commit receipts
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/skygitIG/skygitIG/output/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/skygitIG/skygitIG/output/github-snake.svg" alt="A snake eating my contribution graph" width="100%" />
-  </picture>
-</p>
-
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Smiling%20Face%20with%20Sunglasses.png" alt="" width="30" height="30" align="top" /> Front-end life, summed up
 
 > **Me:** *adds one line of CSS*
