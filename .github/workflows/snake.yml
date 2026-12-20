@@ -28,7 +28,8 @@ jobs:
 
       - name: Build streak card from contribution calendar
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # STREAK_TOKEN (classic PAT, read:user) lets private-repo contributions count.
+          GITHUB_TOKEN: ${{ secrets.STREAK_TOKEN || secrets.GITHUB_TOKEN }}
         run: |
           node src/.github/scripts/streak-card.mjs ${{ github.repository_owner }} "$RUNNER_TEMP/card"
           sudo cp "$RUNNER_TEMP/card/streak.svg" "$RUNNER_TEMP/card/streak-dark.svg" dist/
