@@ -88,8 +88,8 @@ const akash = {
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=skygitIG&hide_border=true&background=00000000&ring=EC4899&fire=EC4899&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=EC4899&sideLabels=A78BFA&dates=9CA3AF&stroke=374151" />
-    <img src="https://streak-stats.demolab.com/?user=skygitIG&hide_border=true&background=00000000&ring=EC4899&fire=EC4899&currStreakNum=111827&sideNums=111827&currStreakLabel=DB2777&sideLabels=7C3AED&dates=6B7280&stroke=D1D5DB" alt="GitHub streak stats" width="480" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/skygitIG/skygitIG/output/streak-dark.svg" />
+    <img src="https://raw.githubusercontent.com/skygitIG/skygitIG/output/streak.svg" alt="GitHub streak stats" width="480" />
   </picture>
 </p>
 
