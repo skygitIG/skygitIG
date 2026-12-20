@@ -1,4 +1,4 @@
-name: Generate contribution snake
+name: Generate snake and streak card
 
 on:
   schedule:
@@ -22,6 +22,16 @@ jobs:
             dist/github-snake.svg?color_snake=#EC4899&color_dots=#EBEDF0,#E9D5FF,#C084FC,#9333EA,#6B21A8
             dist/github-snake-dark.svg?palette=github-dark&color_snake=#EC4899&color_dots=#161B22,#3B0764,#6B21A8,#9333EA,#C084FC
 
+      - uses: actions/checkout@v4
+        with:
+          path: src
+
+      - name: Build streak card from contribution calendar
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          node src/.github/scripts/streak-card.mjs ${{ github.repository_owner }} "$RUNNER_TEMP/card"
+          sudo cp "$RUNNER_TEMP/card/streak.svg" "$RUNNER_TEMP/card/streak-dark.svg" dist/
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:

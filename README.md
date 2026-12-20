@@ -88,6 +88,13 @@ const akash = {
 
 <p align="center">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/skygitIG/skygitIG/output/streak-dark.svg" />
+    <img src="https://raw.githubusercontent.com/skygitIG/skygitIG/output/streak.svg" alt="GitHub contribution streak" width="480" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/skygitIG/skygitIG/output/github-snake-dark.svg" />
     <img src="https://raw.githubusercontent.com/skygitIG/skygitIG/output/github-snake.svg" alt="A snake eating my contribution graph" width="100%" />
   </picture>
