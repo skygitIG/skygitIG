@@ -26,9 +26,10 @@ jobs:
         run: |
           base="https://streak-stats.demolab.com/?user=${{ github.repository_owner }}&hide_border=true&background=00000000&ring=EC4899&fire=EC4899"
           bust="&t=$(date +%s)"
-          curl -fsSL --retry 3 -o dist/streak-dark.svg "${base}&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=EC4899&sideLabels=A78BFA&dates=9CA3AF&stroke=374151${bust}"
-          curl -fsSL --retry 3 -o dist/streak.svg "${base}&currStreakNum=111827&sideNums=111827&currStreakLabel=DB2777&sideLabels=7C3AED&dates=6B7280&stroke=D1D5DB${bust}"
-          grep -q "<svg" dist/streak.svg && grep -q "<svg" dist/streak-dark.svg
+          curl -fsSL --retry 3 -o "$RUNNER_TEMP/streak-dark.svg" "${base}&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=EC4899&sideLabels=A78BFA&dates=9CA3AF&stroke=374151${bust}"
+          curl -fsSL --retry 3 -o "$RUNNER_TEMP/streak.svg" "${base}&currStreakNum=111827&sideNums=111827&currStreakLabel=DB2777&sideLabels=7C3AED&dates=6B7280&stroke=D1D5DB${bust}"
+          grep -q "<svg" "$RUNNER_TEMP/streak.svg" && grep -q "<svg" "$RUNNER_TEMP/streak-dark.svg"
+          sudo cp "$RUNNER_TEMP/streak.svg" "$RUNNER_TEMP/streak-dark.svg" dist/
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
